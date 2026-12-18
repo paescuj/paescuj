@@ -169,7 +169,7 @@ I love to contribute to open source projects in my free time and occasionally de
 
 ##
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
+<a href="https://github.com/stats-organization/github-stats-extended">
     <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./data/stats-dark.svg">
         <img alt="Pascal's GitHub Statistics" src="./data/stats-light.svg">
