@@ -16,17 +16,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v5
+      uses: actions/checkout@v7
 
     - name: Update references
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: |
-        # Ensure comments are present
         grep -Pzq '<!-- references:start -->(\n|.)*<!-- references:end -->' README.md
-        # Get content
         content=$(./data/generate-references.sh)
-        # Replace content within comments with generated data
         awk -v content="$content" -i inplace '
           BEGIN {p=1}
           /^<!-- references:start -->/{print;print content;p=0}
